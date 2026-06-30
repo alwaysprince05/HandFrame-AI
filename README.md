@@ -6,6 +6,12 @@ Built with computer vision, gesture recognition, and asynchronous AI inference u
 
 ---
 
+## 🖼️ Dashboard Preview
+
+![HandFrame AI Dashboard](./dashboard.png)
+
+---
+
 ## 👤 Author
 
 **Prince Maurya**
